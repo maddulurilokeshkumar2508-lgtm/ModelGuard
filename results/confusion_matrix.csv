@@ -1,0 +1,6 @@
+Actual,Not at all ready,Not ready,Partly ready,Ready,Very ready
+Not at all ready,0,0,2,1,1
+Not ready,0,1,5,2,1
+Partly ready,2,5,6,3,2
+Ready,0,2,4,4,2
+Very ready,1,0,3,2,1

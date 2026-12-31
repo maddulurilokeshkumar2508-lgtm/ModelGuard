@@ -1,0 +1,10 @@
+Test,Input_Type,Expected_Status,Actual_Status,Prediction,Response_Time_ms,Result
+Regular student profile,Normal,200,200,Partly ready,41.85,PASS
+Unsupported study hours,Invalid,400,400,N/A,0.79,PASS
+Missing revision answer,Invalid,400,400,N/A,0.55,PASS
+Empty submission,Invalid,400,400,N/A,0.46,PASS
+Lower supported categories,Boundary,200,200,Not at all ready,12.6,PASS
+Upper supported categories,Boundary,200,200,Partly ready,21.63,PASS
+Unusual confidence and study habits,Unusual,200,200,Very ready,19.7,PASS
+Multiple answers for one question,Invalid,400,400,N/A,0.75,PASS
+Oversized form submission,Robustness,413,413,N/A,0.29,PASS
